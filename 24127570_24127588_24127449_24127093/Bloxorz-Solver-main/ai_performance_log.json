@@ -1,0 +1,418 @@
+[
+    {
+        "level": 0,
+        "algorithm": "BFS",
+        "time_seconds": 0.0045,
+        "peak_memory_mb": 0.0146,
+        "nodes_expanded": 0,
+        "solution_length": 7
+    },
+    {
+        "level": 1,
+        "algorithm": "BFS",
+        "time_seconds": 0.0135,
+        "peak_memory_mb": 0.046,
+        "nodes_expanded": 0,
+        "solution_length": 21
+    },
+    {
+        "level": 2,
+        "algorithm": "BFS",
+        "time_seconds": 0.0105,
+        "peak_memory_mb": 0.0385,
+        "nodes_expanded": 0,
+        "solution_length": 35
+    },
+    {
+        "level": 3,
+        "algorithm": "BFS",
+        "time_seconds": 0.0095,
+        "peak_memory_mb": 0.037,
+        "nodes_expanded": 0,
+        "solution_length": 33
+    },
+    {
+        "level": 4,
+        "algorithm": "BFS",
+        "time_seconds": 0.0241,
+        "peak_memory_mb": 0.1305,
+        "nodes_expanded": 0,
+        "solution_length": 18
+    },
+    {
+        "level": 5,
+        "algorithm": "BFS",
+        "time_seconds": 0.0155,
+        "peak_memory_mb": 0.0558,
+        "nodes_expanded": 0,
+        "solution_length": 45
+    },
+    {
+        "level": 6,
+        "algorithm": "BFS",
+        "time_seconds": 0.0255,
+        "peak_memory_mb": 0.1526,
+        "nodes_expanded": 0,
+        "solution_length": 75
+    },
+    {
+        "level": 7,
+        "algorithm": "BFS",
+        "time_seconds": 0.0088,
+        "peak_memory_mb": 0.0447,
+        "nodes_expanded": 0,
+        "solution_length": 46
+    },
+    {
+        "level": 8,
+        "algorithm": "BFS",
+        "time_seconds": 0.0181,
+        "peak_memory_mb": 0.0618,
+        "nodes_expanded": 0,
+        "solution_length": 19
+    },
+    {
+        "level": 9,
+        "algorithm": "BFS",
+        "time_seconds": 0.0279,
+        "peak_memory_mb": 0.079,
+        "nodes_expanded": 0,
+        "solution_length": 72
+    },
+    {
+        "level": 10,
+        "algorithm": "BFS",
+        "time_seconds": 0.0214,
+        "peak_memory_mb": 0.0725,
+        "nodes_expanded": 0,
+        "solution_length": 59
+    },
+    {
+        "level": 11,
+        "algorithm": "BFS",
+        "time_seconds": 0.0165,
+        "peak_memory_mb": 0.0568,
+        "nodes_expanded": 0,
+        "solution_length": 37
+    },
+    {
+        "level": 12,
+        "algorithm": "BFS",
+        "time_seconds": 0.3577,
+        "peak_memory_mb": 6.4715,
+        "nodes_expanded": 0,
+        "solution_length": 91
+    },
+    {
+        "level": 0,
+        "algorithm": "DFS",
+        "time_seconds": 0.0036,
+        "peak_memory_mb": 0.0135,
+        "nodes_expanded": 0,
+        "solution_length": 16
+    },
+    {
+        "level": 0,
+        "algorithm": "UCS",
+        "time_seconds": 0.0045,
+        "peak_memory_mb": 0.0112,
+        "nodes_expanded": 0,
+        "solution_length": 7
+    },
+    {
+        "level": 0,
+        "algorithm": "A*",
+        "time_seconds": 0.0041,
+        "peak_memory_mb": 0.0104,
+        "nodes_expanded": 0,
+        "solution_length": 7
+    },
+    {
+        "level": 1,
+        "algorithm": "DFS",
+        "time_seconds": 0.0123,
+        "peak_memory_mb": 0.0559,
+        "nodes_expanded": 0,
+        "solution_length": 32
+    },
+    {
+        "level": 1,
+        "algorithm": "UCS",
+        "time_seconds": 0.0126,
+        "peak_memory_mb": 0.0384,
+        "nodes_expanded": 0,
+        "solution_length": 21
+    },
+    {
+        "level": 1,
+        "algorithm": "A*",
+        "time_seconds": 0.0065,
+        "peak_memory_mb": 0.0369,
+        "nodes_expanded": 0,
+        "solution_length": 22
+    },
+    {
+        "level": 2,
+        "algorithm": "DFS",
+        "time_seconds": 0.0105,
+        "peak_memory_mb": 0.038,
+        "nodes_expanded": 0,
+        "solution_length": 54
+    },
+    {
+        "level": 2,
+        "algorithm": "UCS",
+        "time_seconds": 0.009,
+        "peak_memory_mb": 0.0359,
+        "nodes_expanded": 0,
+        "solution_length": 35
+    },
+    {
+        "level": 2,
+        "algorithm": "A*",
+        "time_seconds": 0.0134,
+        "peak_memory_mb": 0.0378,
+        "nodes_expanded": 0,
+        "solution_length": 35
+    },
+    {
+        "level": 3,
+        "algorithm": "DFS",
+        "time_seconds": 0.0107,
+        "peak_memory_mb": 0.0325,
+        "nodes_expanded": 0,
+        "solution_length": 37
+    },
+    {
+        "level": 3,
+        "algorithm": "UCS",
+        "time_seconds": 0.0127,
+        "peak_memory_mb": 0.0347,
+        "nodes_expanded": 0,
+        "solution_length": 33
+    },
+    {
+        "level": 3,
+        "algorithm": "A*",
+        "time_seconds": 0.0116,
+        "peak_memory_mb": 0.0356,
+        "nodes_expanded": 0,
+        "solution_length": 33
+    },
+    {
+        "level": 4,
+        "algorithm": "DFS",
+        "time_seconds": 0.0125,
+        "peak_memory_mb": 0.1764,
+        "nodes_expanded": 0,
+        "solution_length": 96
+    },
+    {
+        "level": 4,
+        "algorithm": "UCS",
+        "time_seconds": 0.02,
+        "peak_memory_mb": 0.089,
+        "nodes_expanded": 0,
+        "solution_length": 18
+    },
+    {
+        "level": 4,
+        "algorithm": "A*",
+        "time_seconds": 0.0183,
+        "peak_memory_mb": 0.0835,
+        "nodes_expanded": 0,
+        "solution_length": 18
+    },
+    {
+        "level": 5,
+        "algorithm": "DFS",
+        "time_seconds": 0.0164,
+        "peak_memory_mb": 0.0608,
+        "nodes_expanded": 0,
+        "solution_length": 62
+    },
+    {
+        "level": 5,
+        "algorithm": "UCS",
+        "time_seconds": 0.018,
+        "peak_memory_mb": 0.0535,
+        "nodes_expanded": 0,
+        "solution_length": 45
+    },
+    {
+        "level": 5,
+        "algorithm": "A*",
+        "time_seconds": 0.0168,
+        "peak_memory_mb": 0.0539,
+        "nodes_expanded": 0,
+        "solution_length": 45
+    },
+    {
+        "level": 6,
+        "algorithm": "DFS",
+        "time_seconds": 0.0285,
+        "peak_memory_mb": 0.2098,
+        "nodes_expanded": 0,
+        "solution_length": 101
+    },
+    {
+        "level": 6,
+        "algorithm": "UCS",
+        "time_seconds": 0.0255,
+        "peak_memory_mb": 0.1178,
+        "nodes_expanded": 0,
+        "solution_length": 75
+    },
+    {
+        "level": 6,
+        "algorithm": "A*",
+        "time_seconds": 0.0254,
+        "peak_memory_mb": 0.0859,
+        "nodes_expanded": 0,
+        "solution_length": 75
+    },
+    {
+        "level": 7,
+        "algorithm": "DFS",
+        "time_seconds": 0.0133,
+        "peak_memory_mb": 0.0421,
+        "nodes_expanded": 0,
+        "solution_length": 66
+    },
+    {
+        "level": 7,
+        "algorithm": "UCS",
+        "time_seconds": 0.0154,
+        "peak_memory_mb": 0.043,
+        "nodes_expanded": 0,
+        "solution_length": 46
+    },
+    {
+        "level": 7,
+        "algorithm": "A*",
+        "time_seconds": 0.0146,
+        "peak_memory_mb": 0.0404,
+        "nodes_expanded": 0,
+        "solution_length": 46
+    },
+    {
+        "level": 8,
+        "algorithm": "DFS",
+        "time_seconds": 0.0275,
+        "peak_memory_mb": 0.2195,
+        "nodes_expanded": 0,
+        "solution_length": 52
+    },
+    {
+        "level": 8,
+        "algorithm": "UCS",
+        "time_seconds": 0.0147,
+        "peak_memory_mb": 0.0575,
+        "nodes_expanded": 0,
+        "solution_length": 19
+    },
+    {
+        "level": 8,
+        "algorithm": "A*",
+        "time_seconds": 0.0097,
+        "peak_memory_mb": 0.0452,
+        "nodes_expanded": 0,
+        "solution_length": 19
+    },
+    {
+        "level": 9,
+        "algorithm": "DFS",
+        "time_seconds": 0.0235,
+        "peak_memory_mb": 0.1174,
+        "nodes_expanded": 0,
+        "solution_length": 76
+    },
+    {
+        "level": 9,
+        "algorithm": "UCS",
+        "time_seconds": 0.0234,
+        "peak_memory_mb": 0.0777,
+        "nodes_expanded": 0,
+        "solution_length": 72
+    },
+    {
+        "level": 9,
+        "algorithm": "A*",
+        "time_seconds": 0.018,
+        "peak_memory_mb": 0.0719,
+        "nodes_expanded": 0,
+        "solution_length": 72
+    },
+    {
+        "level": 10,
+        "algorithm": "DFS",
+        "time_seconds": 0.0135,
+        "peak_memory_mb": 0.0788,
+        "nodes_expanded": 0,
+        "solution_length": 91
+    },
+    {
+        "level": 10,
+        "algorithm": "UCS",
+        "time_seconds": 0.017,
+        "peak_memory_mb": 0.0782,
+        "nodes_expanded": 0,
+        "solution_length": 59
+    },
+    {
+        "level": 10,
+        "algorithm": "A*",
+        "time_seconds": 0.0167,
+        "peak_memory_mb": 0.0809,
+        "nodes_expanded": 0,
+        "solution_length": 59
+    },
+    {
+        "level": 11,
+        "algorithm": "DFS",
+        "time_seconds": 0.0145,
+        "peak_memory_mb": 0.0583,
+        "nodes_expanded": 0,
+        "solution_length": 45
+    },
+    {
+        "level": 11,
+        "algorithm": "UCS",
+        "time_seconds": 0.0185,
+        "peak_memory_mb": 0.0638,
+        "nodes_expanded": 0,
+        "solution_length": 37
+    },
+    {
+        "level": 11,
+        "algorithm": "A*",
+        "time_seconds": 0.0167,
+        "peak_memory_mb": 0.0494,
+        "nodes_expanded": 0,
+        "solution_length": 37
+    },
+    {
+        "level": 12,
+        "algorithm": "DFS",
+        "time_seconds": 0.2073,
+        "peak_memory_mb": 4.4174,
+        "nodes_expanded": 0,
+        "solution_length": 614
+    },
+    {
+        "level": 12,
+        "algorithm": "UCS",
+        "time_seconds": 0.3747,
+        "peak_memory_mb": 6.2619,
+        "nodes_expanded": 0,
+        "solution_length": 91
+    },
+    {
+        "level": 12,
+        "algorithm": "A*",
+        "time_seconds": 0.3351,
+        "peak_memory_mb": 4.9887,
+        "nodes_expanded": 0,
+        "solution_length": 91
+    }
+]
